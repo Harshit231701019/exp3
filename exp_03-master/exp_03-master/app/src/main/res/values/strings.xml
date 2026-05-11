@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">02 exp1a</string>
+    <string name="hint_weight">Enter Weight (kg)</string>
+    <string name="hint_height">Enter Height (m)</string>
+    <string name="btn_calculate">Calculate BMI</string>
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="category_obese">Obese</string>
+    <string name="bmi_result">BMI: %.2f (%s)</string>
+    <string name="error_invalid_height">Invalid height</string>
+    <string name="error_empty_fields">Please enter weight and height</string>
+</resources>
